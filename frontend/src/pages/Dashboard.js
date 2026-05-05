@@ -5,8 +5,8 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import {
-  Package, ShoppingCart, ShoppingBag, AlertTriangle,
-  TrendingUp, DollarSign, Warehouse, Clock, ArrowRight
+  Package, ShoppingBag, AlertTriangle,
+  TrendingUp, DollarSign, Clock, ArrowRight
 } from 'lucide-react';
 import { dashboardService, productService } from '../services/api';
 import { StatCard } from '../components/common';

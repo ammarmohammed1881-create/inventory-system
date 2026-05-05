@@ -9,8 +9,7 @@ import { useTheme } from '../../context/ThemeContext';
 import {
   LayoutDashboard, Package, Tags, Truck, ShoppingCart,
   ShoppingBag, BarChart3, Bell, Warehouse, Users, Activity,
-  Moon, Sun, Menu, X, ChevronDown, LogOut, User, Settings,
-  AlertTriangle, TrendingUp, ClipboardList
+  Moon, Sun, Menu, X, ChevronDown, LogOut, User, ClipboardList
 } from 'lucide-react';
 import { notificationService } from '../../services/api';
 
