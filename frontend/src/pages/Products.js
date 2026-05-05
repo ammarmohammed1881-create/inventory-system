@@ -4,7 +4,7 @@
 
 import React, { useState, useEffect, useCallback } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { Plus, Edit2, Trash2, Eye, Package, Filter, RefreshCw } from 'lucide-react';
+import { Plus, Edit2, Trash2, Package, RefreshCw } from 'lucide-react';
 import { productService, categoryService, supplierService } from '../services/api';
 import { useAuth } from '../context/AuthContext';
 import { Modal, ConfirmDialog, Pagination, Badge, EmptyState, SearchInput, Table } from '../components/common';

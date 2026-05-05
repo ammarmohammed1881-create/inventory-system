@@ -4,7 +4,7 @@
 
 import React, { useState, useEffect } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
-import { ArrowLeft, Package, TrendingUp, TrendingDown, RefreshCw } from 'lucide-react';
+import { ArrowLeft, Package, TrendingUp, TrendingDown } from 'lucide-react';
 import { productService } from '../services/api';
 import { Badge } from '../components/common';
 

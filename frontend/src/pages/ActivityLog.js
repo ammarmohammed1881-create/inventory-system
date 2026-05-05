@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import { Activity } from 'lucide-react';
 import { activityService } from '../services/api';
-import { Pagination, EmptyState, Badge } from '../components/common';
+import { Pagination, EmptyState } from '../components/common';
 
 const moduleColors = {
   auth: 'bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400',

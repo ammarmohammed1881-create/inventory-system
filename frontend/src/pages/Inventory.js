@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import { ClipboardList, TrendingUp, TrendingDown } from 'lucide-react';
 import { inventoryService } from '../services/api';
-import { Pagination, EmptyState, Badge } from '../components/common';
+import { Pagination, EmptyState } from '../components/common';
 
 export default function Inventory() {
   const [logs, setLogs] = useState([]);

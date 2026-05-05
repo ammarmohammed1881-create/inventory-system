@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { BarChart3, FileText, Download, TrendingUp, Package, Clock, DollarSign } from 'lucide-react';
+import { BarChart3, FileText, Download, TrendingUp, Package, DollarSign } from 'lucide-react';
 import { reportService } from '../services/api';
 import { StatCard } from '../components/common';
 import { Chart as ChartJS, CategoryScale, LinearScale, BarElement, Title, Tooltip, Legend } from 'chart.js';
@@ -29,7 +29,7 @@ export default function Reports() {
     } catch {} finally { setLoading(false); }
   };
 
-  useEffect(() => { fetchReport(); }, [activeTab]);
+  useEffect(() => { fetchReport(); }, [activeTab, dateRange]);
 
   const downloadFile = async (type, format) => {
     setDownloading(`${type}-${format}`);

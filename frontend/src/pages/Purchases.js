@@ -5,7 +5,7 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import { Plus, ShoppingBag, CheckCircle, X } from 'lucide-react';
 import { purchaseService, supplierService, productService } from '../services/api';
-import { Badge, Pagination, SearchInput, EmptyState, Modal, ConfirmDialog } from '../components/common';
+import { Badge, Pagination, SearchInput, EmptyState, Modal, } from '../components/common';
 import { useAuth } from '../context/AuthContext';
 import toast from 'react-hot-toast';
 

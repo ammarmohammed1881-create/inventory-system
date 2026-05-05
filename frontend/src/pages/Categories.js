@@ -6,7 +6,6 @@ import { Modal, ConfirmDialog, EmptyState } from '../components/common';
 import toast from 'react-hot-toast';
 
 const COLORS = ['#6366f1','#ec4899','#f59e0b','#10b981','#14b8a6','#f97316','#3b82f6','#8b5cf6','#ef4444','#06b6d4'];
-const ICONS = ['box','cpu','shirt','coffee','briefcase','heart','activity','star','home','globe'];
 
 export default function Categories() {
   const [categories, setCategories] = useState([]);
